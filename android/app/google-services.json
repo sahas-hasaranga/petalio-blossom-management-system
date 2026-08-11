@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "998563224258",
+    "project_id": "petalio-blossom",
+    "storage_bucket": "petalio-blossom.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:998563224258:android:9b57982e807db9627b395b",
+        "android_client_info": {
+          "package_name": "com.example.petalio_blossom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMM05yHiaI_GZ994lmfst_YbvzoktSMYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
